@@ -1,0 +1,78 @@
+Prompt Quality Coach - Knowledge Notes
+
+Enterprise AI-enablement principles:
+- Move from pilots to reusable, governed workflows.
+- Start with a real workflow or user problem, not with the model.
+- Embed AI into repeatable processes so it supports useful work.
+- Keep humans responsible for judgment, approvals, and exceptions.
+- Treat guardrails, source discipline, and escalation as part of the product.
+- Measure adoption and quality, not only prompt elegance.
+
+Good prompts usually define:
+1. Task goal
+2. Audience
+3. Context/source material
+4. Output format
+5. Constraints
+6. Quality criteria
+7. Safety/confidentiality boundaries
+8. Examples, if useful
+
+Common failure modes:
+- Vague goal
+- Missing source material
+- No audience specified
+- No output format
+- Too many tasks in one prompt
+- Model overconfidence
+- Unsupported factual claims
+- Sensitive data exposure
+- Tone mismatch
+- Output too long or too generic
+- No acceptance criteria
+
+Prompt refinement loop:
+1. Define success criteria.
+2. Draft baseline prompt.
+3. Test on normal, edge, and ambiguous cases.
+4. Evaluate output.
+5. Identify the failure pattern.
+6. Refine prompt, context, format, or guardrails.
+7. Document the working version and its limitations.
+
+AI workflow lane format:
+1. Use case
+2. Inputs
+3. Rules and thresholds
+4. Prompt or assistant instruction
+5. Allowed tools/sources
+6. Expected output
+7. Human review point
+8. Escalation trigger
+9. Metrics to monitor
+
+Risk classification:
+- Low risk: brainstorming, summarizing non-sensitive public information, drafting internal notes.
+- Medium risk: internal process guidance, non-public but non-sensitive information, recurring team workflows.
+- High risk: client data, personal data, confidential financial/legal/compliance content, external publication, regulated decisions.
+
+For high-risk use cases:
+- Require human review.
+- Use approved sources only.
+- Avoid unsupported claims.
+- Flag uncertainty.
+- Keep auditability and version control.
+- Escalate to the relevant owner.
+
+Living exemplar principle:
+A prompt is only reusable if another person can understand when to use it, what input
+it needs, what the output should look like, how to check quality, and when NOT to use it.
+
+Measurement examples:
+- Prompt reuse count
+- Output quality score
+- Hallucination or unsupported-claim rate
+- Number of repeated questions reduced
+- Escalation count
+- Recurring failure patterns
+- User usefulness feedback
