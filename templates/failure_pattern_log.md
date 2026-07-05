@@ -1,6 +1,6 @@
-# Failure-Pattern Log — template
+# Failure-Pattern Log Template
 
-Track *patterns*, not one-off mistakes — so each failure becomes a better instruction, guardrail, or escalation.
+Track *patterns*, not one-off mistakes, so each failure becomes a better instruction, guardrail, or escalation rule.
 
 | Field | Value |
 |---|---|
@@ -8,7 +8,7 @@ Track *patterns*, not one-off mistakes — so each failure becomes a better inst
 | **Use case** | |
 | **Tool / model** | |
 | **Prompt version** | |
-| **Observed failure** | (hallucination · missing context · wrong format · overconfidence · unsafe disclosure · tone) |
+| **Observed failure** | hallucination; missing context; wrong format; overconfidence; unsafe disclosure; tone mismatch |
 | **Example** | |
 | **Likely cause** | |
 | **Risk level** | low / medium / high |

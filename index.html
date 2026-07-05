@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Use-Case Enablement Workflow — 9 Steps</title>
+<title>AI Use-Case Enablement Workflow - 9 Steps</title>
 <style>
   :root{
     --navy:#0b2545; --navy2:#13315c; --teal:#0b7285; --teal-l:#e3fafc;
     --slate:#3c4858; --muted:#6b7787; --line:#e2e8f0; --bg:#f6f8fb;
-    --green:#2b8a3e; --amber:#b7791f; --red:#c0392b; --white:#fff;
+    --green:#2b8a3e; --white:#fff;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--slate);line-height:1.5;padding:22px}
   .wrap{max-width:1060px;margin:0 auto}
-  header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:26px 30px}
-  header h1{font-size:26px;font-weight:700;letter-spacing:.2px}
+  header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:14px;padding:26px 30px}
+  header h1{font-size:26px;font-weight:700;letter-spacing:0}
   header p{color:#c7d3e4;margin-top:6px;font-size:15px}
-  .directive{margin-top:16px;background:rgba(11,114,133,.35);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:11px 15px;font-size:13.5px;font-weight:600}
+  .directive{margin-top:16px;background:rgba(11,114,133,.35);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:11px 15px;font-size:13.5px;font-weight:600}
   .progress{display:flex;align-items:center;gap:12px;margin:18px 2px 6px}
   .bar{flex:1;height:8px;background:#dfe6ee;border-radius:99px;overflow:hidden}
   .bar>i{display:block;height:100%;width:11%;background:var(--teal);border-radius:99px;transition:width .35s ease}
@@ -24,25 +24,24 @@
   .layout{display:grid;grid-template-columns:320px 1fr;gap:22px;margin-top:14px}
   @media(max-width:820px){.layout{grid-template-columns:1fr}}
   .steps{display:flex;flex-direction:column;gap:8px}
-  .step{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--line);border-radius:11px;padding:12px 14px;cursor:pointer;transition:.18s;text-align:left}
+  .step{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:12px 14px;cursor:pointer;transition:.18s;text-align:left}
   .step:hover{border-color:var(--teal);box-shadow:0 3px 12px rgba(11,37,69,.07)}
   .step.active{border-left-color:var(--teal);background:var(--teal-l)}
   .step.done .num{background:var(--green)}
   .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
   .step.active .num{background:var(--teal)}
   .stitle{font-weight:600;font-size:14.5px;color:var(--navy)}
-  .panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 28px;min-height:420px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px 28px;min-height:420px}
   .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.6px;text-transform:uppercase}
-  .panel h2{font-size:22px;color:var(--navy);margin:6px 0 14px}
+  .panel h2{font-size:22px;color:var(--navy);margin:6px 0 14px;letter-spacing:0}
   .block{margin:14px 0}
   .block .lbl{font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px}
   .block p{font-size:15px}
   .ex{background:#f3f6fa;border-left:3px solid var(--teal);border-radius:8px;padding:10px 13px;font-size:14px;color:var(--navy2)}
-  .risk{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;font-weight:600;border-radius:99px;padding:3px 10px;margin-top:4px}
   .check{display:flex;gap:9px;align-items:flex-start;background:#eef8f0;border:1px solid #cdebd4;border-radius:8px;padding:10px 13px;font-size:14px;color:#1e5b2c}
   .check b{color:var(--green)}
   .nav{display:flex;justify-content:space-between;margin-top:22px}
-  button.btn{border:1px solid var(--teal);background:#fff;color:var(--teal);font-weight:600;font-size:14px;border-radius:9px;padding:9px 18px;cursor:pointer;transition:.15s}
+  button.btn{border:1px solid var(--teal);background:#fff;color:var(--teal);font-weight:600;font-size:14px;border-radius:8px;padding:9px 18px;cursor:pointer;transition:.15s}
   button.btn:hover{background:var(--teal);color:#fff}
   button.btn:disabled{opacity:.4;cursor:default;border-color:var(--line);color:var(--muted)}
   button.btn.prim{background:var(--teal);color:#fff}
@@ -54,8 +53,8 @@
 <div class="wrap">
   <header>
     <h1>AI Use-Case Enablement Workflow</h1>
-    <p>Turn any task into a tested, reliable, reusable AI workflow — in 9 steps.</p>
-    <div class="directive">PRIME DIRECTIVE — Reliability is the constraint · usefulness is the objective · a prompt isn’t “done” until it’s tested, documented, and safe.</div>
+    <p>Turn a task into a tested, reliable, reusable AI workflow in 9 steps.</p>
+    <div class="directive">PRIME DIRECTIVE: reliability is the constraint; usefulness is the objective; a prompt is not done until it is tested, documented, and safe.</div>
     <div class="progress">
       <div class="bar"><i id="barFill"></i></div>
       <div class="pct" id="pctTxt">Step 1 of 9</div>
@@ -68,60 +67,59 @@
   </div>
 
   <footer>
-    An interactive enablement exemplar · built by <b>Ilia Smirnov</b> with AI-assisted development.<br>
-    A demonstration of the reliable-AI-adoption pattern — not a production system.
+    Interactive enablement exemplar built by <b>Ilia Smirnov</b> with AI-assisted development.<br>
+    Demonstration portfolio project only. Not a production system and not affiliated with any employer, client, or selection process.
   </footer>
 </div>
 
 <script>
 const STEPS = [
- {t:"Understand the goal & workflow",
-  what:"Clarify the user’s real task, audience, inputs and desired output before touching a prompt.",
+ {t:"Understand the goal and workflow",
+  what:"Clarify the user's real task, audience, inputs, desired output, and decision context before touching a prompt.",
   why:"Most AI failures come from an unclear goal, not a weak model.",
-  ex:"“Summarise this document” → for whom? how long? what decision does it feed?",
-  chk:"Goal, audience, input and output are all defined."},
+  ex:"'Summarize this document' becomes: for whom, how long, what decision does it support, and what source should be cited?",
+  chk:"Goal, audience, input, output, and decision context are defined."},
  {t:"Define success criteria",
   what:"State what a good output must contain, must avoid, and must cite.",
   why:"You cannot validate or improve what you have not defined.",
-  ex:"“≤150 words, covers risks + actions, cites the source section, no hype.”",
-  chk:"Success criteria written down before drafting."},
+  ex:"Maximum 150 words; covers risks and actions; cites the source section; no unsupported claims.",
+  chk:"Success criteria are written down before drafting."},
  {t:"Classify the risk",
-  what:"Separate low-stakes discovery from higher-trust work (client, personal, legal, financial, compliance).",
+  what:"Separate low-stakes discovery from higher-trust work involving client, personal, legal, financial, compliance, or external-publication risk.",
   why:"Risk decides how many guardrails and how much human oversight you need.",
-  ex:"Brainstorming = low risk. Client-facing recommendations = high risk → human review.",
-  chk:"Risk tier assigned; guardrails scaled to it."},
- {t:"Draft the prompt / assistant",
-  what:"Give it a role, context, the input, an explicit output format, constraints, and one example.",
-  why:"Structure beats cleverness — a clear prompt is reproducible.",
-  ex:"“You are … Given [input], produce [format], avoiding [X]. Example: …”",
-  chk:"Role, context, input, output format and constraints all present."},
+  ex:"Brainstorming is low risk. Client-facing recommendations are high risk and require human review.",
+  chk:"Risk tier is assigned and guardrails are scaled to it."},
+ {t:"Draft the prompt or assistant",
+  what:"Give it a role, context, input, explicit output format, constraints, and one example where useful.",
+  why:"Structure beats cleverness because a clear prompt is easier to test and reuse.",
+  ex:"You are... Given [input], produce [format], using only [sources], avoiding [X].",
+  chk:"Role, context, input, output format, and constraints are present."},
  {t:"Build a small test set",
-  what:"Prepare normal, edge, ambiguous and unsafe cases.",
-  why:"One good answer isn’t reliability — you test the boundaries.",
-  ex:"A clean doc, a messy doc, and a doc containing confidential data.",
-  chk:"Three or more varied test cases ready."},
+  what:"Prepare normal, edge, ambiguous, and unsafe cases.",
+  why:"One good answer is not reliability. Test the boundaries.",
+  ex:"A clean document, a messy document, and a document containing confidential data.",
+  chk:"Three or more varied test cases are ready."},
  {t:"Evaluate against a rubric",
-  what:"Score outputs on accuracy, consistency, clarity, format and safety — against a source of truth.",
-  why:"Turns “seems fine” into measurable, defensible quality.",
-  ex:"1–5 per criterion, plus a check against verified reference data.",
-  chk:"Outputs scored, not eyeballed."},
+  what:"Score outputs on accuracy, consistency, clarity, format, and safety against a source of truth.",
+  why:"This turns 'seems fine' into measurable, defensible quality.",
+  ex:"Score 1-5 per criterion, then verify against the provided source material.",
+  chk:"Outputs are scored, not just eyeballed."},
  {t:"Identify the failure pattern",
-  what:"Name the pattern — hallucination, missing context, wrong format, overconfidence, unsafe disclosure.",
+  what:"Name the pattern: hallucination, missing context, wrong format, overconfidence, unsafe disclosure, or tone mismatch.",
   why:"You fix the cause, not just the single bad output.",
-  ex:"Model invents figures → this is a “no-source / overconfidence” pattern.",
-  chk:"Failure pattern named, not just noticed."},
- {t:"Refine + add guardrails",
-  what:"Change only the failing part; add source requirements, uncertainty language and human-review points.",
-  why:"This is where reliability is actually built in.",
-  ex:"Require citations, flag uncertainty, route sensitive cases to a human.",
-  chk:"Guardrails added and the prompt re-tested."},
+  ex:"The model invents figures: this is a no-source / overconfidence pattern.",
+  chk:"Failure pattern is named, not just noticed."},
+ {t:"Refine and add guardrails",
+  what:"Change only the failing part. Add source requirements, uncertainty language, tool boundaries, and human-review points.",
+  why:"This is where reliability is built into the workflow.",
+  ex:"Require citations, flag uncertainty, and route sensitive cases to a human owner.",
+  chk:"Guardrails are added and the prompt is retested."},
  {t:"Document the reusable exemplar",
-  what:"Capture it as a prompt card (purpose, inputs, output, criteria, tests, failure modes, escalation, version) and feed recurring issues to the backlog.",
-  why:"A living exemplar lets the whole team reuse what works — that’s adoption.",
+  what:"Capture the workflow as a prompt card: purpose, inputs, output, criteria, tests, failure modes, escalation, and version.",
+  why:"A living exemplar lets other people reuse what works. That is adoption.",
   ex:"A prompt card a colleague can pick up and use without asking you.",
-  chk:"Exemplar documented, shared, and versioned."}
+  chk:"Exemplar is documented, shared, and versioned."}
 ];
-const RISK={4:null};
 let cur=0;
 const list=document.getElementById('stepList'), panel=document.getElementById('panel');
 const bar=document.getElementById('barFill'), pct=document.getElementById('pctTxt');
@@ -149,10 +147,10 @@ function go(i){
     <div class="block"><div class="lbl">What you do</div><p>${s.what}</p></div>
     <div class="block"><div class="lbl">Why it matters</div><p>${s.why}</p></div>
     <div class="block"><div class="lbl">Example</div><div class="ex">${s.ex}</div></div>
-    <div class="block"><div class="lbl">Done when</div><div class="check">✓&nbsp;<span><b>Check:</b> ${s.chk}</span></div></div>
+    <div class="block"><div class="lbl">Done when</div><div class="check"><span><b>Check:</b> ${s.chk}</span></div></div>
     <div class="nav">
-      <button class="btn" id="prev" ${i===0?'disabled':''}>← Previous</button>
-      <button class="btn prim" id="next">${i===STEPS.length-1?'Restart':'Next →'}</button>
+      <button class="btn" id="prev" ${i===0?'disabled':''}>Previous</button>
+      <button class="btn prim" id="next">${i===STEPS.length-1?'Restart':'Next'}</button>
     </div>`;
   document.getElementById('prev').onclick=()=>go(Math.max(0,i-1));
   document.getElementById('next').onclick=()=>go(i===STEPS.length-1?0:i+1);

@@ -63,10 +63,11 @@ For high-risk use cases:
 - Flag uncertainty.
 - Keep auditability and version control.
 - Escalate to the relevant owner.
+- Do not use a public GPT or public chat as the processing environment for confidential material.
 
 Living exemplar principle:
-A prompt is only reusable if another person can understand when to use it, what input
-it needs, what the output should look like, how to check quality, and when NOT to use it.
+A prompt is reusable only if another person can understand when to use it, what input
+it needs, what the output should look like, how to check quality, and when not to use it.
 
 Measurement examples:
 - Prompt reuse count
