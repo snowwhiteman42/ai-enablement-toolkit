@@ -11,6 +11,20 @@ Use this checklist before making the repository public or sending it as a portfo
 - Link the GitHub Pages demo if enabled.
 - Be ready to explain which parts were AI-assisted and which design choices you made.
 
+## Suggested GitHub Metadata
+
+Description:
+
+> Practical AI enablement toolkit for Custom GPT prompt review: prompt cards, test cases, guardrails, failure logs, and human-in-the-loop validation.
+
+Website:
+
+> https://snowwhiteman42.github.io/ai-enablement-toolkit/
+
+Topics:
+
+`ai-enablement`, `prompt-engineering`, `custom-gpt`, `llm-evaluation`, `human-in-the-loop`, `ai-guardrails`, `responsible-ai`, `prompt-library`, `knowledge-management`
+
 ## Avoid
 
 - Do not include confidential, personal, client, employer, or selection-specific material.
